@@ -1,0 +1,17 @@
+# Nmap 7.94 scan initiated
+# Command: sudo nmap -sS 172.20.10.0/28
+
+Nmap scan report for 172.20.10.X
+Host is up (0.0030s latency).
+
+PORT     STATE SERVICE
+80/tcp   open  http
+443/tcp  open  https
+
+Nmap scan report for 172.20.10.X
+Host is up (0.0021s latency).
+
+PORT     STATE SERVICE
+22/tcp   open  ssh
+
+Nmap done: 16 IP addresses (3 hosts up) scanned.
