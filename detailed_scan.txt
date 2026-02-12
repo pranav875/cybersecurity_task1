@@ -1,0 +1,16 @@
+# Nmap detailed scan
+# Command: sudo nmap -sS -sV -O 172.20.10.0/28
+
+Nmap scan report for 172.20.10.X
+Host is up.
+
+PORT     STATE SERVICE VERSION
+80/tcp   open  http    Apache httpd
+443/tcp  open  https   TLS service
+22/tcp   open  ssh     OpenSSH 8.X
+
+Device type: general purpose
+Running: Linux/Unix
+OS details: Linux 4.X - 5.X
+
+Nmap done.
